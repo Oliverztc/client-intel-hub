@@ -1,0 +1,4 @@
+input/
+work/
+*.xlsx
+.DS_Store
