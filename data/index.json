@@ -1,0 +1,33 @@
+{
+  "updated_at": "2026-12-03T21:10:55+08:00",
+  "timezone": "Asia/Shanghai",
+  "latest_date": "2026-12-03",
+  "dates": [
+    {
+      "date": "2026-12-03",
+      "events": "data/events/events_20261203.jsonl",
+      "run": "data/runs/run_20261203.json",
+      "scanned_clients": 112,
+      "hits": 28,
+      "by_type": {
+        "战略": 7,
+        "营销": 4,
+        "产品": 9,
+        "风险": 2,
+        "业绩": 4,
+        "渠道": 1,
+        "组织": 1
+      }
+    }
+  ],
+  "reference": {
+    "listing_check": {
+      "path": "data/reference/listing_check.json",
+      "updated_at": "2026-12-03T21:07:02+08:00"
+    },
+    "calendar_overseas": {
+      "path": "data/reference/calendar_overseas.json",
+      "updated_at": "2026-12-03T21:10:55+08:00"
+    }
+  }
+}
