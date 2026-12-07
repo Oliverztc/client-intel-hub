@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-07T08:29:28+08:00",
+  "updated_at": "2026-12-07T08:30:48+08:00",
   "timezone": "Asia/Shanghai",
   "latest_date": "2026-12-07",
   "dates": [
     {
       "date": "2026-12-07",
       "events": "data/events/events_20261207.jsonl",
-      "run": null,
-      "scanned_clients": null,
+      "run": "data/runs/run_20261207.json",
+      "scanned_clients": 370,
       "hits": 9,
       "by_type": {
         "渠道": 3,
