@@ -1,8 +1,46 @@
 {
-  "updated_at": "2026-12-16T08:39:00+08:00",
+  "updated_at": "2026-12-22T00:56:45+08:00",
   "timezone": "Asia/Shanghai",
-  "latest_date": "2026-12-16",
+  "latest_date": "2026-12-21",
   "dates": [
+    {
+      "date": "2026-12-21",
+      "events": "data/events/events_20261221.jsonl",
+      "run": "data/runs/run_20261221.json",
+      "scanned_clients": 370,
+      "hits": 4,
+      "by_type": {
+        "营销": 2,
+        "渠道": 1,
+        "产品": 1
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "events": "data/events/events_20261218.jsonl",
+      "run": "data/runs/run_20261218.json",
+      "scanned_clients": 112,
+      "hits": 11,
+      "by_type": {
+        "业绩": 1,
+        "营销": 2,
+        "产品": 5,
+        "组织": 1,
+        "渠道": 2
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "events": "data/events/events_20261217.jsonl",
+      "run": "data/runs/run_20261217.json",
+      "scanned_clients": 112,
+      "hits": 3,
+      "by_type": {
+        "营销": 1,
+        "战略": 1,
+        "产品": 1
+      }
+    },
     {
       "date": "2026-12-16",
       "events": "data/events/events_20261216.jsonl",
