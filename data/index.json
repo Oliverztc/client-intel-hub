@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-12-22T00:57:13+08:00",
+  "updated_at": "2026-12-22T08:46:11+08:00",
   "timezone": "Asia/Shanghai",
-  "latest_date": "2026-12-21",
+  "latest_date": "2026-12-22",
   "dates": [
+    {
+      "date": "2026-12-22",
+      "events": "data/events/events_20261222.jsonl",
+      "run": "data/runs/run_20261222.json",
+      "scanned_clients": 112,
+      "hits": 8,
+      "by_type": {
+        "营销": 1,
+        "产品": 5,
+        "战略": 1,
+        "渠道": 1
+      }
+    },
     {
       "date": "2026-12-21",
       "events": "data/events/events_20261221.jsonl",
