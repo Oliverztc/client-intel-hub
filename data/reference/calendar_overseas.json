@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-03T21:10:55+08:00",
+ "updated_at": "2027-01-01T08:25:00+08:00",
  "refresh": "每月首个工作日更新",
  "count": 28,
- "published_count": 10,
+ "published_count": 8,
  "note": "仅采用公司 IR 日历或官方公告载明的日期；未公布的不估算。ticker 已按官方资料更正（如 Birkenstock 为 NYSE: BIRK，Gap Inc. 为 NYSE: GAP）。",
  "items": [
   {
@@ -26,14 +26,14 @@
    "name_en": "Nike",
    "ticker": "NKE",
    "exchange": "NYSE",
-   "next_earnings_date": "2026-12-17",
-   "earnings_call_date": "2026-12-17",
-   "next_period": "FY2027 Q2",
-   "last_reported_period": "FY2027 Q1（截至2026-08-31）",
+   "next_earnings_date": "",
+   "earnings_call_date": "",
+   "next_period": "FY2027 Q3",
+   "last_reported_period": "FY2027 Q2（2026-12-17已发布）",
    "ir_url": "https://investors.nike.com/news-events/ir-calendar",
-   "status": "已公布",
-   "note": "官方公告确认2026-12-17收盘后发布FY2027第二季度业绩，并于太平洋时间14:00召开电话会。",
-   "updated_at": "2026-12-03"
+   "status": "暂未公布",
+   "note": "FY2027 Q2已于2026-12-17发布；官网IR尚未公告FY2027 Q3财报及电话会日期。",
+   "updated_at": "2027-01-01"
   },
   {
    "id": "e09",
@@ -71,14 +71,14 @@
    "name_en": "lululemon",
    "ticker": "LULU",
    "exchange": "NASDAQ",
-   "next_earnings_date": "2026-12-08",
-   "earnings_call_date": "2026-12-08",
-   "next_period": "FY2026 Q3",
-   "last_reported_period": "FY2026 Q2",
+   "next_earnings_date": "",
+   "earnings_call_date": "",
+   "next_period": "FY2026 Q4及全年",
+   "last_reported_period": "FY2026 Q3（2026-12-08已发布）",
    "ir_url": "https://corporate.lululemon.com/investors/news-and-events/events-and-presentations",
-   "status": "已公布",
-   "note": "官方事件页及公告确认2026-12-08发布FY2026第三季度业绩，并于美东时间16:30召开电话会。",
-   "updated_at": "2026-12-03"
+   "status": "暂未公布",
+   "note": "FY2026 Q3已于2026-12-08发布；官网IR Events暂未公布下次财报日期。",
+   "updated_at": "2027-01-01"
   },
   {
    "id": "e129",
@@ -191,14 +191,14 @@
    "name_en": "Birkenstock Holding plc",
    "ticker": "BIRK",
    "exchange": "NYSE",
-   "next_earnings_date": "2026-12-10",
-   "earnings_call_date": "2026-12-10",
-   "next_period": "FY2026 Q4及全年（截至2026-09-30）",
-   "last_reported_period": "FY2026 Q3（截至2026-06-30）",
+   "next_earnings_date": "",
+   "earnings_call_date": "",
+   "next_period": "FY2027 Q1",
+   "last_reported_period": "FY2026 Q4及全年（2026-12-10已发布）",
    "ir_url": "https://www.birkenstock-holding.com/financials",
-   "status": "已公布",
-   "note": "官方公告确认2026-12-10美股开盘前发布FY2026 Q4及全年业绩，并于美东时间08:00召开电话会及网络直播。 已核实美国主要上市代码为NYSE:BIRK，不使用客户表中的BIR.DE。",
-   "updated_at": "2026-12-03"
+   "status": "暂未公布",
+   "note": "FY2026 Q4及全年已于2026-12-10发布；官网IR尚未公布FY2027 Q1财报日期。",
+   "updated_at": "2027-01-01"
   },
   {
    "id": "e28",
@@ -266,14 +266,14 @@
    "name_en": "PUMA",
    "ticker": "PUM.DE",
    "exchange": "Frankfurt",
-   "next_earnings_date": "",
+   "next_earnings_date": "2027-03-11",
    "earnings_call_date": "",
-   "next_period": "",
+   "next_period": "FY 2026",
    "last_reported_period": "2026 Q3",
    "ir_url": "https://about.puma.com/en/investor-relations/calendar",
-   "status": "暂未公布",
-   "note": "官方日历显示最近一次为2026-10-30 Q3业绩，未列出2026-12-03后的下一次官方日期。",
-   "updated_at": "2026-12-03"
+   "status": "已公布",
+   "note": "PUMA官网投资者日历列出2027-03-11发布Financial Results FY 2026。",
+   "updated_at": "2027-01-01"
   },
   {
    "id": "e60",

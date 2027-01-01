@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-12-31T08:25:15+08:00",
+  "updated_at": "2027-01-01T08:22:45+08:00",
   "timezone": "Asia/Shanghai",
-  "latest_date": "2026-12-31",
+  "latest_date": "2027-01-01",
   "dates": [
+    {
+      "date": "2027-01-01",
+      "events": "data/events/events_20270101.jsonl",
+      "run": "data/runs/run_20270101.json",
+      "scanned_clients": 112,
+      "hits": 10,
+      "by_type": {
+        "组织": 1,
+        "渠道": 2,
+        "营销": 1,
+        "产品": 6
+      }
+    },
     {
       "date": "2026-12-31",
       "events": "data/events/events_20261231.jsonl",
@@ -279,7 +292,7 @@
     },
     "calendar_overseas": {
       "path": "data/reference/calendar_overseas.json",
-      "updated_at": "2026-12-03T21:10:55+08:00"
+      "updated_at": "2027-01-01T08:25:00+08:00"
     }
   }
 }
